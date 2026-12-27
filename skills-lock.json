@@ -1,23 +1,26 @@
 {
-  "version": 1,
   "skills": {
     "conductor-setup": {
-      "source": "biw/skills",
-      "sourceType": "github",
+      "commit": "587e16083c6043fa246021159e4401e679263721",
+      "computedHash": "59971a6a9fb5daa1b59f20233fe61223bd5220be72d485440b19b217a1bcd4fe",
       "skillPath": "skills/conductor-setup/SKILL.md",
-      "computedHash": "946ccb7c75b0d1edbd64a88b5701ded25988d16a987835843aec651f02e855ef"
+      "source": "biw/skills",
+      "sourceType": "github"
     },
     "install-anti-slop": {
-      "source": "dmmulroy/anti-slop",
-      "sourceType": "github",
+      "commit": "63dbb09f73438e550a6991dc6d778f979ffbf183",
+      "computedHash": "3d0294ca7cca885e1c676fe52ca49f127089ec7aa6e6e3e5fb2d9a38333ad1b3",
       "skillPath": "skills/install-anti-slop/SKILL.md",
-      "computedHash": "b903a7ac2c823d473a4b0046834fccbab0bc75ee4fda8be4f81efa895d475b01"
+      "source": "dmmulroy/anti-slop",
+      "sourceType": "github"
     },
     "review-fix-address-bots": {
-      "source": "biw/skills",
-      "sourceType": "github",
+      "commit": "587e16083c6043fa246021159e4401e679263721",
+      "computedHash": "9dce1a8ed4f2f4a26674f7cbf5b7483bed182702515599d4bcb739fe328aa4b0",
       "skillPath": "skills/review-fix-address-bots/SKILL.md",
-      "computedHash": "44f5a087d34e444abf84a783f0a6e84ffc6be6b471c10149a7750e6416495a19"
+      "source": "biw/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
